@@ -12,7 +12,7 @@ Currently supported:
  
 For more information, and installation instructions, please see [the documentation](https://modular-avatar.nadena.dev/dev/docs/experimental-features/resonite-support), and also refer to the installation instructions for [Modular Avatar itself](https://modular-avatar.nadena.dev/dev/docs/intro).
 
-Note: Some NDMF plugin may not work correctly, especially if it requires VRChat SDK. Please see [`nadena.dev.ndmf.platform` API documentation](https://ndmf.nadena.dev/api/nadena.dev.ndmf.platform.html) to add platform declaration, if you are its developer.
+Note: Some NDMF plugins may not work correctly, especially if it requires VRChat SDK. Please see [`nadena.dev.ndmf.platform` API documentation](https://ndmf.nadena.dev/api/nadena.dev.ndmf.platform.html) to add platform declaration, if you are a plugin developer.
 
 # 日本語版
 
